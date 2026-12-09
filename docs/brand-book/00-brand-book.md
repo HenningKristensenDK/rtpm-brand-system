@@ -48,7 +48,7 @@ Exactly one text highlight per canvas: a single contiguous span of 1 to 4 words 
 - Navy mark on light grounds, white on dark. Indigo is the digital accent, never the logo colour. Never recolour, outline or add gradients.
 - Always place the supplied artwork from the logos group, or the `Logo` component. Never re-type the wordmark or redraw the mark.
 - The descriptor "Project Management" shows only on primary, cold-contact touchpoints. Lockup B needs at least 40px icon height.
-- No logo on face-and-hook posts or carousel interiors. Permitted on the carousel closer, milestone/announcement cards and banners.
+- Full logo on the carousel closer, milestone/announcement cards and banners. A small "Real Time" lockup in a corner is allowed on other single images, face-and-hook included. Never on carousel interiors (marketing-rules 4, 2026-12-09).
 
 ## Iconography
 

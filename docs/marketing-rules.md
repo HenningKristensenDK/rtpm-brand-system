@@ -5,8 +5,10 @@ Architecture). These govern LinkedIn graphics, video thumbnails, outreach
 slides, carousels, and rtpm.dk. Read this before generating any marketing
 or web asset — it's more specific than "use the brand colors."
 
-v5 · updated 2026-09-10 · added LinkedIn comment visual template (E),
-spec verified against a Henning-approved, mobile-tested image.
+v6 · updated 2026-12-09 · fixed vs free (0.5), logo allowed small in a
+corner (4), comment visual 3:2 (E), profile chip and drawings (G),
+five-second test (8). Decisions by Henning 2026-12-06 to 2026-12-09.
+v5 · 2026-09-10 · added LinkedIn comment visual template (E).
 Source of truth for the doctrine: `docs/RTPM 1. Core Tokens.dc.html`,
 sections 08–11.
 
@@ -83,6 +85,21 @@ adding a second highlight.
 
 ---
 
+## 0.5 Fixed and free (Henning, 2026-12-09)
+
+Claude and the people who make RTPM visuals need room to make the
+message land. So the rules come in two kinds.
+
+**Fixed:** the palette and colour meaning (0.3), the two fonts, logo and
+photos as placed files (never redrawn or typed), every number traced to
+an approved source, sample data labelled, and technical objects drawn
+in real proportions.
+
+**Defaults:** layout, sizes, word counts, template choice, element
+count and canvas structure. A maker may break a default when the result
+reads better, and says why in one line. One highlight per canvas (2)
+stays the strong default: a second highlight needs a reason.
+
 ## 1. Format doctrine — the rule most likely to be skipped
 
 **A 16:9 asset is never a cropped 4:5. Each format is a separate design.**
@@ -148,9 +165,12 @@ hooks.
 
 ## 4. Logo rationing
 
-No logo on face-and-hook posts or carousel interiors. Permitted only on:
-the carousel closer, milestone/announcement cards, and banners. Always
-placed artwork from `assets/logos/` — never re-typed as text.
+The full logo belongs on the carousel closer, milestone/announcement
+cards and banners. On any other single image (face-and-hook, scene,
+field sheet) a small "Real Time" lockup in a corner is allowed, about
+220px wide on a 1080 canvas, white on navy or navy on light (Henning,
+2026-12-09). Never on carousel interiors. Always placed artwork from
+`assets/logos/`, never re-typed as text; lockups A and B stay retired.
 
 ## 5. Placeholder discipline
 
@@ -165,8 +185,8 @@ and the framework/comparison matrix.
 
 ### A. Face + hook (highest-frequency asset)
 - **4:5 feed post**: real photo, headline max 2 lines at 96px/1.08,
-  name+role strip at base, **no RTPM logo** (this is a personal post,
-  not an ad). Figure bleeds off right edge and bottom. Headline in left
+  name+role strip at base. Logo optional, small in a corner only (4):
+  this is a personal post, not an ad. Figure bleeds off right edge and bottom. Headline in left
   58%. Two variants: full-bleed navy (default), or light split with
   **indigo** highlight instead of gold (per 2 — gold is unreadable on
   light).
@@ -208,15 +228,17 @@ this is a comparison, not a scorecard.
   permitted decorative use of the mark), headline max 3 lines at 108px.
 
 ### E. LinkedIn comment visual
-- **Canvas**: 1440×1080 (4:3). The only marketing format built at 4:3 —
-  this is LinkedIn's in-feed comment crop, fixed by the platform, not a
-  design choice.
+- **Canvas**: 1440×960 (3:2) since 2026-12-06. The LinkedIn app showed
+  a 4:3 comment image as a 3:2 frame, centre-cropped about 6% top and
+  bottom (one Android screenshot, 2026-12-06), so 3:2 is built to fit.
+  Re-check if LinkedIn changes the crop. The image shows about 160px
+  wide on desktop: build for the thumbnail, 3 to 6 words.
 - **Safe margins**: top 80px, left 120px, right 140px, bottom 160px,
   minimum. Content inside these clips at LinkedIn's crop before a reader
   can expand the image.
-- **Minimum type sizes** (must read on a phone without opening the
-  image): headline 95px, single stat number 80px, category/column label
-  27px, caption/source line 22px.
+- **Minimum type sizes** on 1440×960 (must read on a phone without
+  opening the image): headline 110px, subheader 48px, nothing under
+  40px. At most 3 to 4 short labels.
 - One idea, one highlight — same rule as any other canvas (2). Typical
   use: the "layer 2" comment on a face+hook post, turning the number the
   headline promised into one image.
@@ -236,6 +258,17 @@ this is a comparison, not a scorecard.
   gold rule and colour shift carry the direction.
 
 ---
+
+### G. Profile chip, scenes and drawings
+- **Profile chip** (Henning's posts): round photo in a white ring,
+  "Henning Kristensen", "Founder, solution architect and customer
+  lead". No verified badge. Photos are placed files.
+- **Scenes**: a drawn scene from the work (a turbine, a monopile, a
+  drawing on a bench) carries the point before the caption. Draw
+  technical objects in real proportions; the readers are engineers.
+- **Comment visual and motion**: keep the bottom 180px of a 4:5 feed
+  image and the bottom 200px of a 4:5 motion piece free of essentials
+  (LinkedIn's player bar and gradient).
 
 ## 7. Website (rtpm.dk) — different rules from marketing
 
@@ -302,14 +335,18 @@ screen in time, and allowed. Durations and easings come from the
 4. Exactly one highlight, one grammatical unit — gold on dark, indigo on
    light, never both (marketing) — or no text highlight at all, gold
    reserved for one CTA button (website).
-5. Is a logo actually permitted on this asset type? (Carousel closer /
-   milestone / banner only — not face-and-hook, not carousel interiors.)
+5. Logo: full on closer / milestone / banner, small in a corner on
+   other single images, never on carousel interiors (4).
 6. Is this one of the three content-gated templates (single-stat card,
    carousel data interior, framework matrix)? If so, flag as
    placeholder-only until real figures are approved.
 7. Sentence case, 5–7 words, no em-dashes, no stacked question marks.
 8. Does the canvas use one of the signature structures (9) where one
    applies — in RTPM's wording, not a paraphrase?
+9. New template or series opener: five-second test. Show it on a phone
+   for five seconds to five people in the target role; ask "What was
+   happening?" and "What would you check next?". Report counts, not
+   likes. Never overwrite a tested version.
 
 ---
 
