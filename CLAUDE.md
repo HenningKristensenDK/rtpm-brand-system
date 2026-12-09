@@ -67,9 +67,11 @@ Full doctrine: `docs/marketing-rules.md` Part 0 and section 9.
    statistics and section anchors).
 7. **If this work is a marketing asset** (LinkedIn graphic, thumbnail,
    slide) rather than product/website UI, read `docs/marketing-rules.md`
-   in full before generating anything — the one-highlight rule, format
-   doctrine (4:5 vs 16:9), and logo rationing rules are strict and have
-   no exceptions, including for before/after or comparison layouts.
+   in full before generating anything. Section 0.5 says what is fixed
+   (palette, fonts, placed logo and photo files, sourced numbers, real
+   proportions) and what is a default a maker may break with a stated
+   reason. The one-highlight rule stays the strong default, including
+   for before/after or comparison layouts.
 8. **Icons:** thirteen module pictograms only, sharp corners, monoline,
    matching the logo's construction. Never a library icon (Lucide,
    Feather or any other set), and never applied to a role, sector or

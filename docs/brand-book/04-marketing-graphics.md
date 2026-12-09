@@ -24,7 +24,7 @@ Templates are specified at true export dimensions (shown at 40% in the source). 
 
 **Logo is rationed**
 
-- No logo on face-and-hook or carousel interiors.
+- Logo small in a corner on single images, face-and-hook included; never on carousel interiors (marketing-rules 4, 2026-12-09).
 - Permitted on the closer, milestone cards and banners.
 - Placed artwork only, never re-typed.
 
@@ -66,7 +66,7 @@ The stop-scroll asset. Highest frequency in the system.
 1080 × 1350. Status: Candidate for locking.
 
 - **Purpose:** Henning's personal-brand post. A face and one sharp line: the line does the work, the face buys the second of attention that lets it be read.
-- **Must include:** real talking-head photo, one headline of max two lines, no RTPM logo. Name and role strip at the base.
+- **Must include:** real talking-head photo, one headline of max two lines, logo optional and small in a corner. Name and role strip at the base.
 - **Layout:** figure bleeds off the right edge and the bottom. Headline occupies the left 58% with 88px margins. Headline 96px / 1.08.
 - **Variants:**
   - Variant 1, full-bleed navy (default). Yellow highlight.
@@ -89,7 +89,7 @@ Don't:
 1920 × 1080. Status: Candidate for locking.
 
 - **Purpose:** video thumbnail. Read at 320px wide in a feed, so it carries three or four words and nothing else.
-- **Must include:** face, headline of max four words, no RTPM logo. A topic tag is permitted above the headline.
+- **Must include:** face, headline of max four words, logo optional and small in a corner. A topic tag is permitted above the headline.
 - **Layout:** face right, text left, split at 58/42. Headline 132px minimum. No play button: LinkedIn draws its own and two compete.
 - **Highlight:** the topic tag is the canvas's one highlight; the whole headline is set in white.
 - **Logo:** not permitted.
