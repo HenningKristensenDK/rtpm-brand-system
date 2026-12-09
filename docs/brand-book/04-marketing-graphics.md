@@ -71,7 +71,7 @@ The stop-scroll asset. Highest frequency in the system.
 - **Variants:**
   - Variant 1, full-bleed navy (default). Yellow highlight.
   - Variant 2, light split, for contrast in a feed run. Indigo highlight replaces yellow on light ground.
-- **Logo:** not permitted.
+- **Logo:** optional, a small "Real Time" lockup in a corner (marketing-rules 4).
 - **Values in the visual example:** variant 1 headline 96px / 1.08 white with the highlight span in `#FFCC00`; variant 2 headline 92px / 1.08 in `#15162B` with the highlight span in `#0D08D2`, preceded by an Inter 26px / 600 uppercase indigo tag; name strip Inter 34px / 700 white, role Inter 27px / 400 in `#CFCEFF`.
 
 Do:
@@ -80,7 +80,7 @@ Do:
 - On the light variant, switch the highlight to indigo. Yellow on white is unreadable.
 
 Don't:
-- Add the RTPM logo. This is a personal post; the logo makes it an ad.
+- Add the full logo. A personal post carries at most a small corner lockup; a full logo makes it an ad.
 - Run the headline over the face. Text stays in its own column.
 - Exceed two lines of headline, or drop below 88px type. It must survive a phone thumbnail.
 
@@ -92,7 +92,7 @@ Don't:
 - **Must include:** face, headline of max four words, logo optional and small in a corner. A topic tag is permitted above the headline.
 - **Layout:** face right, text left, split at 58/42. Headline 132px minimum. No play button: LinkedIn draws its own and two compete.
 - **Highlight:** the topic tag is the canvas's one highlight; the whole headline is set in white.
-- **Logo:** not permitted.
+- **Logo:** optional, a small "Real Time" lockup in a corner (marketing-rules 4).
 - **Values in the visual example:** topic tag Inter 30px / 600 uppercase `#FFCC00`; headline Barlow Semi Condensed 148px / 700 / 1.03 white; name Inter 32px / 500 `#CFCEFF` at 104px from the left.
 
 Do:
@@ -180,7 +180,7 @@ Don't:
 
 - **Must include and rules:** max four numbered steps, one title line. Mobile-first: the connector runs down the left at x=124px, step labels 44px, body 28px. Four is the ceiling: a fifth step will not clear the caption fold in a feed.
 - **Highlight:** the final step marker is the gold (structural gold); the headline stays white.
-- **Logo:** not permitted.
+- **Logo:** optional, a small "Real Time" lockup in a corner (marketing-rules 4).
 - **Values in the visual example:** title Barlow Semi Condensed 88px / 700 / 1.08 white on dark; step number Inter 32px / 700; step label Inter 44px / 600 / 1.2 white; body Inter 28px / 400 / 1.45 `#CFCEFF`.
 
 Do: let the final step marker be the gold. It is the payoff, so the headline stays white.
@@ -193,7 +193,7 @@ Don't: compress five steps in by shrinking type. Cut a step instead.
 
 - **Must include and rules:** exactly one contrast idea, split top and bottom at 50%. Top half light and muted: the old way. Bottom half navy with the indigo glow: the RTPM way.
 - **Gold:** the divider is a 4px gold rule, the only gold on the canvas.
-- **Logo:** not permitted.
+- **Logo:** optional, a small "Real Time" lockup in a corner (marketing-rules 4).
 - **Values in the visual example:** labels Inter 27px / 600 ("Today" `#8A8CA6`, "With RTPM" `#FFCC00`); headlines Barlow Semi Condensed 92px / 700 / 1.06 (`#595B78` top, white bottom); supporting lines Inter 29px / 400 / 1.5 (`#8A8CA6` top, `#CFCEFF` bottom).
 
 Do: set the "today" half in muted grey. It should feel flat, because that is the argument.
@@ -230,7 +230,7 @@ The short-form set.
 1080 × 1350, one number, nothing else. Status: Candidate. Content-gated.
 
 - **Must include and rules:** one dominant number and one line of plain-language context. Number at 380px in gold, source line at the base: a stat with no attribution is not usable in this market. Shown with placeholder digits; the template stays unpopulated until a figure is approved.
-- **Logo:** not permitted.
+- **Logo:** optional, a small "Real Time" lockup in a corner (marketing-rules 4).
 - **Values in the visual example:** context line Inter 27px / 600 `#CFCEFF`; number Barlow Semi Condensed 380px / 700 / 0.82 `#FFCC00`; outcome statement Barlow Semi Condensed 76px / 700 / 1.1 white, two lines maximum; source Inter 25px / 400 / 1.5 `#CFCEFF`.
 
 Do: cite the source in full, and keep the digit count to three characters or fewer at this size.
