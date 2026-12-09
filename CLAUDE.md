@@ -72,6 +72,8 @@ Full doctrine: `docs/marketing-rules.md` Part 0 and section 9.
    proportions) and what is a default a maker may break with a stated
    reason. The one-highlight rule stays the strong default, including
    for before/after or comparison layouts.
+   Start from the closest finished example in `examples/` (README there
+   maps job to example) rather than a blank canvas.
 8. **Icons:** thirteen module pictograms only, sharp corners, monoline,
    matching the logo's construction. Never a library icon (Lucide,
    Feather or any other set), and never applied to a role, sector or
@@ -91,6 +93,7 @@ this repo exists to prevent.
   `docs/RTPM 1. Core Tokens.dc.html` sections 08–11
 - Colors, type, spacing, radius, shadow, motion: `tokens/tokens.css` (only file)
 - Motion and animation: `docs/motion.md`
+- Finished marketing examples and the motion template: `examples/`
 - Components: `components/*.tsx`
 - Logo rules: `docs/logo-spec.md`
 - Marketing/website visual rules: `docs/marketing-rules.md`

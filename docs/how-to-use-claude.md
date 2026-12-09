@@ -12,7 +12,7 @@ Underneath it sits the hierarchy order: Position, then Size, then Colour, then W
 
 ## Where the brand system lives
 
-One repository, one truth: `HenningKristensenDK/rtpm-brand-system` (local folder `C:\Users\henni\rtpm-design-system`). Everything else reads from it. Nothing is redefined locally.
+One repository, one truth: `HenningKristensenDK/rtpm-brand-system` (local folder `C:\Users\henni\projects\rtpm\rtpm-brand-system`). Everything else reads from it. Nothing is redefined locally.
 
 | File | What it governs |
 |---|---|
